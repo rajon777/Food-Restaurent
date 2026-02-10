@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/* font-family: "Work Sans", sans-serif; */
+*{
+    margin: 0;
+    padding: 0;
+}
+#hero{
+    background: linear-gradient(0deg, rgb(16,16,16)-19.5%, rgba(16,16,16,0)-100%), url("/assets/hero-bg.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 600px;
+    /* width: 100%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.hero-content{
+    width: 900px;
+    opacity: 0,8;
+    color: aliceblue;
+    font-family: "Work Sans", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.had-description{
+   margin-top: 20px;
+    color: #c2bfbf;
+}
+.had-content{
+    line-height: 40px;
+    margin-top: 20px;
+}
+.had-description{
+    width: 900px;
+    opacity: 0,8;
+    color: aliceblue;
+    font-family: "Work Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.btn{
+    padding: 14px 18px;
+    color: beige;
+    font-size: 15px;
+    font-weight: 600;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background: #07b427;
+    border: none;
+    margin: auto;
+    margin-top: 20px;
+    width: 200px;
+    text-align: center;
+    cursor: pointer;
+}
+.container{
+    width: 600px;
+    /* width: 100%; */
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    
+}
+.card{
+    display: flex;
+    width: 300px;
+    gap: 50px;
+    margin: 0;
+     
+}
+.title{
+    width: 550px;
+    color: rgb(0, 0, 0);
+    font-family: "Work Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+    display: block;
+    margin: 50px auto;
+}
+.card-contain{
+     font-family: "Work Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0%;
+    text-align: center;
+}
